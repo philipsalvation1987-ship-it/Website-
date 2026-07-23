@@ -1,0 +1,28 @@
+# --- Core framework ---
+Django==5.1.4
+djangorestframework==3.15.2
+
+# --- Database ---
+psycopg[binary]==3.2.3
+
+# --- Auth ---
+djangorestframework-simplejwt==5.3.1
+
+# --- CORS / security headers ---
+django-cors-headers==4.6.0
+
+# --- Environment management ---
+python-decouple==3.8
+
+# --- Filtering / API polish ---
+django-filter==24.3
+drf-spectacular==0.27.2
+
+# --- Rate limiting (used from Phase 10, installed now to lock the version) ---
+django-ratelimit==4.1.0
+
+# --- WSGI server for production-style runs ---
+gunicorn==23.0.0
+
+# --- Static files ---
+whitenoise==6.8.2
